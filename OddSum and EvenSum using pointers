@@ -1,0 +1,30 @@
+#include <stdio.h>
+void sum(int *arr,int n)
+{
+    
+    //int *ptr=arr;
+    int oddsum=0,evensum=0;
+    for(int i=0;i<n;i++)
+    {
+        if(*arr%2 ==1)
+        {
+            oddsum+=*arr;
+        }
+        else
+        {
+            evensum+=*arr;
+        }
+        arr++;
+    }
+    
+    printf("addsum=%d\n",oddsum);
+    printf("evensum=%d",evensum);
+}    
+
+int main()
+{
+    int arr[]={1,2,3,4,5};
+    int n=sizeof(arr)/sizeof(arr[0]);
+    sum(arr,n);
+    return 0;
+}
